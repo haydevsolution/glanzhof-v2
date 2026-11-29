@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T22:15:00+01:00",
+  "title": "Design System: Glanzhof Fahrzeugaufbereitung",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Stahlblau",
+        "canonical": "#8db3de",
+        "tonalRamp": [
+          "#0d1a2a",
+          "#1b3350",
+          "#2e527b",
+          "#4a76a8",
+          "#6b96c6",
+          "#8db3de",
+          "#c3d8ef",
+          "#eaf2fa"
+        ]
+      },
+      "accent-2": {
+        "role": "primary",
+        "displayName": "Helles Stahlblau",
+        "canonical": "#c3d8ef",
+        "tonalRamp": [
+          "#0d1a2a",
+          "#1b3350",
+          "#2e527b",
+          "#4a76a8",
+          "#6b96c6",
+          "#8db3de",
+          "#c3d8ef",
+          "#eaf2fa"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Nachtblau",
+        "canonical": "#0a121c",
+        "tonalRamp": [
+          "#0a121c",
+          "#152334",
+          "#22374f",
+          "#35506f",
+          "#55708f",
+          "#8097b3",
+          "#b3c2d4",
+          "#e3e9f0"
+        ]
+      },
+      "bg-2": {
+        "role": "neutral",
+        "displayName": "Hallenblau",
+        "canonical": "#0f1a28",
+        "tonalRamp": [
+          "#0a121c",
+          "#152334",
+          "#22374f",
+          "#35506f",
+          "#55708f",
+          "#8097b3",
+          "#b3c2d4",
+          "#e3e9f0"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Schieferblau",
+        "canonical": "#152334",
+        "tonalRamp": [
+          "#0a121c",
+          "#152334",
+          "#22374f",
+          "#35506f",
+          "#55708f",
+          "#8097b3",
+          "#b3c2d4",
+          "#e3e9f0"
+        ]
+      },
+      "surface-hover": {
+        "role": "neutral",
+        "displayName": "Schieferblau hell",
+        "canonical": "#1a2b40",
+        "tonalRamp": [
+          "#0a121c",
+          "#152334",
+          "#22374f",
+          "#35506f",
+          "#55708f",
+          "#8097b3",
+          "#b3c2d4",
+          "#e3e9f0"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Kühles Weiß",
+        "canonical": "#e8edf3",
+        "tonalRamp": [
+          "#141b24",
+          "#2c3745",
+          "#485668",
+          "#66768a",
+          "#8292a6",
+          "#a9b6c6",
+          "#cfd8e2",
+          "#e8edf3"
+        ]
+      },
+      "ink-dim": {
+        "role": "neutral",
+        "displayName": "Gedämpftes Weiß",
+        "canonical": "#a9b6c6",
+        "tonalRamp": [
+          "#141b24",
+          "#2c3745",
+          "#485668",
+          "#66768a",
+          "#8292a6",
+          "#a9b6c6",
+          "#cfd8e2",
+          "#e8edf3"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Stahlgrau",
+        "canonical": "#8292a6",
+        "tonalRamp": [
+          "#141b24",
+          "#2c3745",
+          "#485668",
+          "#66768a",
+          "#8292a6",
+          "#a9b6c6",
+          "#cfd8e2",
+          "#e8edf3"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Haarlinie",
+        "canonical": "rgba(232, 237, 243, 0.12)",
+        "tonalRamp": [
+          "#141b24",
+          "#2c3745",
+          "#485668",
+          "#66768a",
+          "#8292a6",
+          "#a9b6c6",
+          "#cfd8e2",
+          "#e8edf3"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Starke Haarlinie",
+        "canonical": "rgba(232, 237, 243, 0.26)",
+        "tonalRamp": [
+          "#141b24",
+          "#2c3745",
+          "#485668",
+          "#66768a",
+          "#8292a6",
+          "#a9b6c6",
+          "#cfd8e2",
+          "#e8edf3"
+        ]
+      },
+      "veil": {
+        "role": "neutral",
+        "displayName": "Schleier",
+        "canonical": "rgba(6, 11, 18, 0.96)",
+        "tonalRamp": [
+          "#0a121c",
+          "#152334",
+          "#22374f",
+          "#35506f",
+          "#55708f",
+          "#8097b3",
+          "#b3c2d4",
+          "#e3e9f0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Die eine Hauptüberschrift je Seite."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Abschnittsüberschriften."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Paketnamen, Schritte, Bildunterschriften."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Preise und Faktenwerte in Serifen mit Versalziffern."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Ein einleitender Satz in Serifen-Kursiv."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Fließtext, höchstens 62 Zeichen je Zeile."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Begriffe in Faktenlisten, Feldbeschriftungen, Etiketten."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Buttons, Pfeil-Links und Navigation in gesperrten Versalien."
+      }
+    },
+    "shadows": [
+      {
+        "name": "navigationslinie",
+        "value": "0 1px 0 rgba(232, 237, 243, 0.12)",
+        "purpose": "Unterkante der Navigation nach dem Scrollen."
+      },
+      {
+        "name": "akzentkante",
+        "value": "inset 0 1px 0 #8db3de",
+        "purpose": "Oberkante der hervorgehobenen Paketspalte."
+      },
+      {
+        "name": "textschleier",
+        "value": "0 1px 14px rgba(6, 11, 18, 0.7)",
+        "purpose": "text-shadow der Navigationspunkte über dem Hero-Bild."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2, .7, .2, 1)",
+        "purpose": "Einzige Kurve für Zustände, Auftritte und Bildbewegung."
+      },
+      {
+        "name": "state",
+        "value": "0.3s",
+        "purpose": "Farb- und Rahmenwechsel an Links, Feldern und Tasten."
+      },
+      {
+        "name": "fill-rise",
+        "value": "0.5s",
+        "purpose": "Von unten aufsteigende Button-Füllung, Navigationslinie, Flächenwechsel der Paketspalten."
+      },
+      {
+        "name": "image-reveal",
+        "value": "clip-path inset(0 0 100% 0) → inset(0), 1.3s",
+        "purpose": "Bilder öffnen sich beim Scrollen einmalig von unten."
+      },
+      {
+        "name": "image-zoom",
+        "value": "scale(1.05), 1.2s",
+        "purpose": "Hover und Fokus auf Bildfeldern."
+      },
+      {
+        "name": "hero-rise",
+        "value": "1.2s, Versatz 0 / .12 / .22 / .36s",
+        "purpose": "Gestaffelter Auftritt der vier Hero-Blöcke (36px von unten, 6px Unschärfe)."
+      },
+      {
+        "name": "kenburns",
+        "value": "26s ease-in-out infinite alternate, scale 1 → 1.12",
+        "purpose": "Langsamer Zoom des Hero-Bildes der Startseite."
+      },
+      {
+        "name": "marquee",
+        "value": "48s linear infinite",
+        "purpose": "Durchlauf des Laufbands."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none; transition-duration: .01ms",
+        "purpose": "Unter prefers-reduced-motion entfällt jede Bewegung; Bilder sind unbeschnitten, das Laufband scrollbar."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1100px"
+      },
+      {
+        "name": "menu",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button (Rahmen)",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Zweitaktionen und Paketanfragen; die Stahlblau-Füllung steigt beim Hover von unten auf.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Vorher / Nachher <span class=\"ds-arrow\" aria-hidden=\"true\"></span></a>",
+      "css": ".ds-btn { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: space-between; gap: 14px; padding: 17px 28px; font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; line-height: 1.2; border: 1px solid var(--line-strong, rgba(232,237,243,.26)); border-radius: 0; background: transparent; color: var(--ink, #e8edf3); text-decoration: none; cursor: pointer; transition: color .5s cubic-bezier(.2,.7,.2,1), border-color .5s cubic-bezier(.2,.7,.2,1); } .ds-btn::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--accent, #8db3de); transform: translateY(101%); transition: transform .5s cubic-bezier(.2,.7,.2,1); } .ds-btn:hover::before, .ds-btn:focus-visible::before { transform: translateY(0); } .ds-btn:hover, .ds-btn:focus-visible { border-color: var(--accent, #8db3de); color: var(--bg, #0a121c); } .ds-btn:focus-visible { outline: 1px solid var(--accent, #8db3de); outline-offset: 4px; } .ds-btn:hover .ds-arrow { transform: translateX(6px); } .ds-btn:active { transform: translateY(1px); } .ds-arrow { display: inline-block; flex: none; width: 22px; height: 10px; background: currentColor; -webkit-mask: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10'%3E%3Cpath d='M0 5h21M16.5 .8 21 5l-4.5 4.2' fill='none' stroke='%23000' stroke-width='1.1'/%3E%3C/svg%3E\") center / contain no-repeat; mask: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10'%3E%3Cpath d='M0 5h21M16.5 .8 21 5l-4.5 4.2' fill='none' stroke='%23000' stroke-width='1.1'/%3E%3C/svg%3E\") center / contain no-repeat; transition: transform .4s cubic-bezier(.2,.7,.2,1); } "
+    },
+    {
+      "name": "Button (gefüllt)",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "Die Hauptaktion einer Ansicht, in der Regel „Termin anfragen“.",
+      "html": "<a class=\"ds-btn ds-btn--solid\" href=\"#\">Termin anfragen <span class=\"ds-arrow\" aria-hidden=\"true\"></span></a>",
+      "css": ".ds-btn { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: space-between; gap: 14px; padding: 17px 28px; font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; line-height: 1.2; border: 1px solid var(--line-strong, rgba(232,237,243,.26)); border-radius: 0; background: transparent; color: var(--ink, #e8edf3); text-decoration: none; cursor: pointer; transition: color .5s cubic-bezier(.2,.7,.2,1), border-color .5s cubic-bezier(.2,.7,.2,1); } .ds-btn::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--accent, #8db3de); transform: translateY(101%); transition: transform .5s cubic-bezier(.2,.7,.2,1); } .ds-btn:hover::before, .ds-btn:focus-visible::before { transform: translateY(0); } .ds-btn:hover, .ds-btn:focus-visible { border-color: var(--accent, #8db3de); color: var(--bg, #0a121c); } .ds-btn:focus-visible { outline: 1px solid var(--accent, #8db3de); outline-offset: 4px; } .ds-btn:hover .ds-arrow { transform: translateX(6px); } .ds-btn:active { transform: translateY(1px); } .ds-btn--solid { background: var(--accent, #8db3de); border-color: var(--accent, #8db3de); color: var(--bg, #0a121c); } .ds-btn--solid::before { background: var(--accent-2, #c3d8ef); } .ds-btn--solid:hover, .ds-btn--solid:focus-visible { border-color: var(--accent-2, #c3d8ef); } .ds-arrow { display: inline-block; flex: none; width: 22px; height: 10px; background: currentColor; -webkit-mask: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10'%3E%3Cpath d='M0 5h21M16.5 .8 21 5l-4.5 4.2' fill='none' stroke='%23000' stroke-width='1.1'/%3E%3C/svg%3E\") center / contain no-repeat; mask: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10'%3E%3Cpath d='M0 5h21M16.5 .8 21 5l-4.5 4.2' fill='none' stroke='%23000' stroke-width='1.1'/%3E%3C/svg%3E\") center / contain no-repeat; transition: transform .4s cubic-bezier(.2,.7,.2,1); } "
+    },
+    {
+      "name": "Pfeil-Link",
+      "kind": "custom",
+      "refersTo": "more-link",
+      "description": "Verweis ohne Rahmen über einer Haarlinie, für „mehr davon“.",
+      "html": "<a class=\"ds-more\" href=\"#\">Alle Arbeiten <span class=\"ds-arrow\" aria-hidden=\"true\"></span></a>",
+      "css": ".ds-more { display: inline-flex; align-items: center; gap: 12px; font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: var(--ink, #e8edf3); text-decoration: none; padding-bottom: 6px; border-bottom: 1px solid var(--line-strong, rgba(232,237,243,.26)); transition: border-color .4s cubic-bezier(.2,.7,.2,1), color .4s cubic-bezier(.2,.7,.2,1); } .ds-more:hover, .ds-more:focus-visible { border-color: var(--accent, #8db3de); color: var(--accent-2, #c3d8ef); } .ds-more:focus-visible { outline: 1px solid var(--accent, #8db3de); outline-offset: 4px; } .ds-more:hover .ds-arrow { transform: translateX(6px); } .ds-arrow { display: inline-block; flex: none; width: 22px; height: 10px; background: currentColor; -webkit-mask: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10'%3E%3Cpath d='M0 5h21M16.5 .8 21 5l-4.5 4.2' fill='none' stroke='%23000' stroke-width='1.1'/%3E%3C/svg%3E\") center / contain no-repeat; mask: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10'%3E%3Cpath d='M0 5h21M16.5 .8 21 5l-4.5 4.2' fill='none' stroke='%23000' stroke-width='1.1'/%3E%3C/svg%3E\") center / contain no-repeat; transition: transform .4s cubic-bezier(.2,.7,.2,1); } "
+    },
+    {
+      "name": "Navigationspunkte",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Versalien mit einlaufender Stahlblau-Linie für Hover und aktive Seite.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link ds-active\" href=\"#\">Start</a><a class=\"ds-nav-link\" href=\"#\">Leistungen</a><a class=\"ds-nav-link\" href=\"#\">Galerie</a><a class=\"ds-nav-link\" href=\"#\">Kontakt</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 30px; padding: 16px 24px; background: var(--bg, #0a121c); } .ds-nav-link { position: relative; padding: 8px 0; font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500; color: var(--ink, #e8edf3); opacity: .82; white-space: nowrap; text-decoration: none; transition: opacity .3s cubic-bezier(.2,.7,.2,1); } .ds-nav-link::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--accent, #8db3de); transform: scaleX(0); transform-origin: right; transition: transform .5s cubic-bezier(.2,.7,.2,1); } .ds-nav-link:hover, .ds-nav-link.ds-active, .ds-nav-link:focus-visible { opacity: 1; } .ds-nav-link:hover::after, .ds-nav-link.ds-active::after { transform: scaleX(1); transform-origin: left; } .ds-nav-link:focus-visible { outline: 1px solid var(--accent, #8db3de); outline-offset: 4px; }"
+    },
+    {
+      "name": "Eingabefeld",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Rechtwinkliges Feld mit Versalien-Beschriftung darüber; Fokus färbt Rahmen und Füllung.",
+      "html": "<label class=\"ds-field\"><span>Name</span><input class=\"ds-input\" type=\"text\" placeholder=\"Ihr Name\"></label>",
+      "css": ".ds-field { display: grid; gap: 10px; font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif; } .ds-field > span { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: var(--ink-dim, #a9b6c6); } .ds-input { width: 100%; min-height: 52px; padding: 14px 16px; font: inherit; font-size: 16px; color: var(--ink, #e8edf3); background: rgba(232,237,243,.03); border: 1px solid var(--line-strong, rgba(232,237,243,.26)); border-radius: 0; transition: border-color .3s cubic-bezier(.2,.7,.2,1), background-color .3s cubic-bezier(.2,.7,.2,1); } .ds-input::placeholder { color: var(--ink-muted, #8292a6); opacity: 1; } .ds-input:hover { border-color: rgba(232,237,243,.42); } .ds-input:focus, .ds-input:focus-visible { outline: none; border-color: var(--accent, #8db3de); background: rgba(141,179,222,.07); }"
+    },
+    {
+      "name": "Paketspalte (hervorgehoben)",
+      "kind": "card",
+      "refersTo": "plan-top",
+      "description": "Preiszeilen zwischen Haarlinien; die empfohlene Spalte steht in Schieferblau mit Akzentkante.",
+      "html": "<article class=\"ds-plan\"><span class=\"ds-plan-flag\">Empfohlen</span><h3 class=\"ds-plan-name\">Glanz Premium</h3><ul class=\"ds-prices\"><li><span>Kleinwagen</span><strong>299 €</strong></li><li><span>Mittelklasse / Kombi</span><strong>349 €</strong></li></ul><ul class=\"ds-includes\"><li>Hochglanzpolitur</li><li>Motorwäsche</li></ul></article>",
+      "css": ".ds-plan { position: relative; max-width: 420px; padding: 40px 32px; background: var(--surface, #152334); box-shadow: inset 0 1px 0 var(--accent, #8db3de); font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif; transition: background-color .5s cubic-bezier(.2,.7,.2,1); } .ds-plan:hover { background: #1a2b40; } .ds-plan-flag { position: absolute; top: 0; right: 0; padding: 6px 12px; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600; background: var(--accent, #8db3de); color: var(--bg, #0a121c); } .ds-plan-name { margin: 0; font-family: 'Cormorant Garamond', 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 36px; line-height: 1.04; letter-spacing: -0.01em; color: var(--ink, #e8edf3); } .ds-prices, .ds-includes { list-style: none; padding: 0; } .ds-prices { margin: 26px 0 0; } .ds-prices li { display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line, rgba(232,237,243,.12)); font-size: 15px; color: var(--ink-dim, #a9b6c6); } .ds-prices li:last-child { border-bottom: 1px solid var(--line, rgba(232,237,243,.12)); } .ds-prices strong { margin-left: auto; font-family: 'Cormorant Garamond', 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1; color: var(--ink, #e8edf3); font-variant-numeric: lining-nums tabular-nums; } .ds-includes { margin: 30px 0 0; font-size: 15px; color: var(--ink, #e8edf3); } .ds-includes li { position: relative; padding: 9px 0 9px 28px; } .ds-includes li::before { content: ''; position: absolute; left: 0; top: 1.3em; width: 14px; height: 1px; background: var(--accent, #8db3de); }"
+    },
+    {
+      "name": "Vorher-Nachher-Etiketten",
+      "kind": "chip",
+      "refersTo": "tag-after",
+      "description": "Zwei Etiketten auf einem Vergleichsbild: Vorher auf dunklem Schleier, Nachher gefüllt in Stahlblau.",
+      "html": "<div class=\"ds-compare\"><span class=\"ds-tag ds-tag--before\">Vorher</span><span class=\"ds-tag ds-tag--after\">Nachher</span></div>",
+      "css": ".ds-compare { position: relative; width: 320px; aspect-ratio: 1 / 1; background: var(--surface, #152334); } .ds-tag { position: absolute; top: 14px; padding: 6px 12px; font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; background: rgba(10,18,28,.84); color: var(--ink, #e8edf3); } .ds-tag--before { left: 14px; } .ds-tag--after { right: 14px; background: var(--accent, #8db3de); color: var(--bg, #0a121c); }"
+    },
+    {
+      "name": "Faktenzeile",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Abschluss des Hero: starke Haarlinie, darunter Begriff als Label und Wert in Serifen.",
+      "html": "<dl class=\"ds-meta\"><div><dt>Standort</dt><dd>Münchingen</dd></div><div><dt>Pakete</dt><dd>ab 99 €</dd></div><div><dt>Rückmeldung</dt><dd>innerhalb von 24 Stunden</dd></div></dl>",
+      "css": ".ds-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px 48px; margin: 0; padding: 28px 0 0; border-top: 1px solid var(--line-strong, rgba(232,237,243,.26)); background: var(--bg, #0a121c); } .ds-meta dt { font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-dim, #a9b6c6); } .ds-meta dd { margin: 6px 0 0; font-family: 'Cormorant Garamond', 'EB Garamond', Georgia, serif; font-size: 26px; line-height: 1.15; color: var(--ink, #e8edf3); font-variant-numeric: lining-nums; }"
+    },
+    {
+      "name": "Taste der Bildansicht",
+      "kind": "button",
+      "refersTo": "lightbox-button",
+      "description": "Quadratische Rahmen-Taste für zurück, weiter und schließen in der Bildansicht.",
+      "html": "<button class=\"ds-lb-btn\" type=\"button\" aria-label=\"Nächstes Bild\"><span class=\"ds-arrow\" aria-hidden=\"true\"></span></button>",
+      "css": ".ds-lb-btn { width: 50px; height: 50px; display: grid; place-items: center; padding: 0; background: rgba(10,18,28,.6); border: 1px solid var(--line-strong, rgba(232,237,243,.26)); border-radius: 0; color: var(--ink, #e8edf3); cursor: pointer; transition: background-color .3s cubic-bezier(.2,.7,.2,1), border-color .3s cubic-bezier(.2,.7,.2,1), color .3s cubic-bezier(.2,.7,.2,1); } .ds-lb-btn:hover { background: var(--accent, #8db3de); border-color: var(--accent, #8db3de); color: var(--bg, #0a121c); } .ds-lb-btn:focus-visible { outline: 1px solid var(--accent, #8db3de); outline-offset: 4px; } .ds-arrow { display: inline-block; flex: none; width: 22px; height: 10px; background: currentColor; -webkit-mask: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10'%3E%3Cpath d='M0 5h21M16.5 .8 21 5l-4.5 4.2' fill='none' stroke='%23000' stroke-width='1.1'/%3E%3C/svg%3E\") center / contain no-repeat; mask: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10'%3E%3Cpath d='M0 5h21M16.5 .8 21 5l-4.5 4.2' fill='none' stroke='%23000' stroke-width='1.1'/%3E%3C/svg%3E\") center / contain no-repeat; transition: transform .4s cubic-bezier(.2,.7,.2,1); } "
+    }
+  ],
+  "narrative": {
+    "northStar": "Die Halle bei Nacht",
+    "overview": "Die Seite ist so dunkel wie der Raum, in dem gearbeitet wird, und das Licht kommt von den Fotos. Der Grund ist tiefes Marineblau in drei eng gestaffelten Stufen, der Text kühles Weiß, und ein einziges helles Stahlblau aus dem Logo markiert alles, was sich anklicken oder hervorheben lässt. Vorlage für den Stil ist die vom Inhaber genannte Referenz mak-garten.de, übersetzt von Grün in Marineblau: große, leichte Serifen-Überschriften, gesperrte Versalien für alles Funktionale, viel Abstand.\n\nFlächen werden nicht in Kästen gepackt. Die Seite gliedert sich über Haarlinien in zwei Stärken und über einen kaum merklichen Tonwechsel zwischen den Abschnitten. Es gibt keine Rundungen und keine weichen Schatten. Preise, Fakten und Listen stehen als Zeilen zwischen Linien, nicht als Karten. Bilder sind die hellsten Flächen der Seite und bekommen die großzügigsten Formate.\n\nBewegung ist langsam und gerichtet: Füllungen steigen von unten auf, Bilder öffnen sich per Beschnitt von unten, der Hero tritt gestaffelt auf. Text ist immer sichtbar und wird nie eingeblendet. Die Welt ersetzt eine frühere helle Fassung mit runden weißen Karten und Pillen-Buttons; diese ist ausdrücklich verworfen.",
+    "keyCharacteristics": [
+      "Dunkles Marineblau in drei Stufen, nur ein Farbmodus (`color-scheme: dark`)",
+      "Ein Akzent: helles Stahlblau, mit einer helleren Stufe für Hover",
+      "Cormorant Garamond leicht und groß, Satzschreibweise mit Punkt am Ende",
+      "Manrope für Fließtext und gesperrte Versalien-Labels",
+      "Haarlinien statt Kästen, Eckenradius überall 0",
+      "Buttons als Rahmen mit von unten aufsteigender Füllung",
+      "Fotos als Lichtquelle, mit festen Seitenverhältnissen"
+    ],
+    "rules": [
+      {
+        "name": "Die Ein-Akzent-Regel",
+        "body": "Stahlblau ist die einzige Farbe. Eine gefüllte Stahlblau-Fläche gibt es pro Ansicht für die Hauptaktion und für das, was ausdrücklich hervorgehoben wird (Nachher, Empfohlen). Alles andere ist Linie, Strich oder Textfarbe.",
+        "section": "colors"
+      },
+      {
+        "name": "Die Licht-kommt-vom-Foto-Regel",
+        "body": "Keine Fläche der Oberfläche ist heller als `surface`. Helligkeit gehört den Bildern.",
+        "section": "colors"
+      },
+      {
+        "name": "Die Satzschreibweise-Regel",
+        "body": "Überschriften sind Sätze: Großschreibung wie im Fließtext, leichtes Gewicht, gern mit Punkt am Ende. Versalien und Sperrung gehören allein Manrope in 11 bis 12 px.",
+        "section": "typography"
+      },
+      {
+        "name": "Die Versalziffern-Regel",
+        "body": "Zahlen stehen überall als Versalziffern (`lining-nums`), in Preiszeilen zusätzlich als Tabellenziffern. Cormorants Mediävalziffern erscheinen nirgends.",
+        "section": "typography"
+      },
+      {
+        "name": "Die Haarlinien-Regel",
+        "body": "Was getrennt werden muss, bekommt eine 1 px starke Linie in `line` oder `line-strong`, keinen Kasten und keinen Schatten. Die starke Linie eröffnet eine Gruppe, die schwache trennt ihre Zeilen.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** alle Farben über die Custom Properties in `styles.css` beziehen (`--bg`, `--bg-2`, `--surface`, `--ink`, `--ink-dim`, `--ink-muted`, `--accent`, `--accent-2`, `--line`, `--line-strong`).",
+      "**Do** Gruppen mit einer Linie in `line-strong` eröffnen und ihre Zeilen mit `line` trennen.",
+      "**Do** Überschriften in Cormorant Garamond 300 als Satz schreiben und mit `max-width` in Zeichen (15 bis 17ch) umbrechen.",
+      "**Do** Preise und Zahlen als Versalziffern setzen, in Spalten als Tabellenziffern.",
+      "**Do** Text auf Stahlblau immer in `bg` setzen.",
+      "**Do** für jede Hover-Füllung dieselbe Bewegung verwenden: von unten nach oben, `cubic-bezier(.2, .7, .2, 1)`, 0,5 s.",
+      "**Do** Bildern ein festes Seitenverhältnis geben und sie formatfüllend beschneiden.",
+      "**Do** jede neue Bewegung unter `prefers-reduced-motion` abschalten.",
+      "**Do** Seiten über `.impeccable/gen.py` ändern: Die sieben HTML-Seiten werden daraus erzeugt, Handänderungen an den HTML-Dateien gehen beim nächsten Lauf verloren. `styles.css` und `site.js` werden direkt gepflegt."
+    ],
+    "donts": [
+      "**Don't** Rundungen einführen. Der Eckenradius ist überall 0, auch an Buttons, Feldern und Etiketten.",
+      "**Don't** weiche Schlagschatten verwenden. `box-shadow` ist nur als 1 px starke Linie erlaubt.",
+      "**Don't** helle Flächen, weiße Karten oder Pillen-Buttons bauen; das ist die verworfene Vorgängerfassung.",
+      "**Don't** eine zweite Akzentfarbe einführen. Unterscheidung geschieht über Linie, Tonstufe und Schriftgröße.",
+      "**Don't** Text beim Scrollen einblenden. Der Auftritt per Beschnitt gilt nur für Bilder.",
+      "**Don't** Schriften oder andere Dateien von externen Diensten laden.",
+      "**Don't** Überschriften in Versalien oder fett setzen.",
+      "**Don't** Texte, Preise, Bilder oder Kontaktdaten im Zuge von Designarbeit verändern."
+    ]
+  }
+}
