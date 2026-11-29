@@ -488,7 +488,7 @@ legal("impressum", "Impressum | Glanzhof Fahrzeugaufbereitung", "Impressum und A
     ("Angaben gemäß § 5 DDG", "Glanzhof Fahrzeugaufbereitung<br>Christian Di Luca<br>Hintere Gasse 1<br>70825 Münchingen"),
     ("Kontakt", f"Telefon: {TEL}<br>E-Mail: {MAILTO}"),
     ("Verantwortlich für den Inhalt", "Christian Di Luca, Adresse wie oben."),
-    ("Umsatzsteuer", "Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: bitte hier ergänzen."),
+    ("Umsatzsteuer", "Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE457775773"),
     ("Streitschlichtung", "Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."),
     ("Bildnachweis", "Die Fahrzeug- und Hallenaufnahmen sind eigene Fotos. Das Titelbild der Startseite ist eine digital erstellte Darstellung unserer Halle."),
 ], "Dieser Text ist eine Vorlage und keine Rechtsberatung. Bitte vor der Veröffentlichung prüfen und die offenen Angaben ergänzen.")

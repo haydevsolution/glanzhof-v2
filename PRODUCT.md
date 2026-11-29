@@ -32,7 +32,7 @@ Aufbereitung von Hand durch den Inhaber persönlich, in eigener Halle mit Hexago
 - Statisches HTML/CSS/JS ohne Build-Schritt, Hosting auf Vercel mit `cleanUrls`.
 - Keine Cookies, kein Tracking, keine externen Dienste. Schriften werden deshalb selbst gehostet.
 - Texte, Preise, Bilder und Kontaktdaten sind verbindlich und werden bei Designarbeiten nicht verändert.
-- Offen: Die Umsatzsteuer-ID im Impressum fehlt noch. Impressum und Datenschutz sind Vorlagen und müssen vor Veröffentlichung geprüft werden.
+- Umsatzsteuer-ID: DE457775773 (vom Inhaber am 29.11.2026 geliefert). Offen: Impressum und Datenschutz sind Vorlagen und müssen vor Veröffentlichung geprüft werden.
 
 ## Brand Commitments
 

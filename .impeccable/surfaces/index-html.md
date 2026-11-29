@@ -29,4 +29,4 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 
 ## Unresolved
 
-- Umsatzsteuer-ID im Impressum fehlt (Inhalt, nicht Design).
+- Keine offenen Punkte zum Design.
