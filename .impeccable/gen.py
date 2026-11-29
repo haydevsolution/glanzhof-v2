@@ -104,10 +104,6 @@ FOOTER = f'''<footer class="footer">
 '''
 
 
-def crumbs(label):
-    return f'<ol class="breadcrumb" aria-label="Brotkrumen"><li><a href="/">Start</a></li><li aria-current="page">{label}</li></ol>'
-
-
 def shot(src, title, caption, alt, w, h, ratio="r-34", lazy=True):
     return (f'<a class="shot rv {ratio}" href="/assets/{src}" data-zoom data-title="{title}" data-caption="{caption}">'
             f'<img src="/assets/{src}" alt="{alt}" width="{w}" height="{h}"{LAZY if lazy else ""} decoding="async"></a>')
@@ -241,7 +237,7 @@ CLASS_ROWS = [("klein", "Kleinwagen"), ("mittel", "Mittelklasse"), ("ober", "Obe
 
 def plan(no, name, prices, includes, top=False):
     rows = "".join(f'<li>{icon(i)}<span>{l}</span><strong>{p} €</strong></li>' for (i, l), p in zip(CLASS_ROWS, prices))
-    inc = "".join(f"<li>{x}</li>" for x in includes)
+    inc = "".join(f"<li>{x}</li>" if x in includes else f'<li class="off"><span class="sr">Nicht enthalten: </span>{x}</li>' for x in PREMIUM)
     tag = f'Paket {no}'
     flag = '<span class="plan-flag">Empfohlen</span>' if top else ''
     q = name.replace(" ", "%20")
@@ -263,7 +259,6 @@ page("leistungen", "Leistungen & Pakete | Glanzhof Fahrzeugaufbereitung",
   <img class="hero-bg" src="/assets/studio-wand.jpg" alt="" width="3024" height="4032" fetchpriority="high">
   <div class="hero-overlay"></div>
   <div class="page-hero-inner wrap">
-    {crumbs("Leistungen")}
     <h1>Drei Pakete, drei Fahrzeugklassen.</h1>
     <p>Der Preis richtet sich nach der Größe Ihres Fahrzeugs: Kleinwagen, Mittelklasse oder Oberklasse.</p>
     <ul class="classes">
@@ -334,7 +329,6 @@ page("galerie", "Galerie – Vorher / Nachher | Glanzhof Fahrzeugaufbereitung",
      "Ergebnisse aus der Halle in Münchingen: Lackpolitur, Innenreinigung und Felgenaufbereitung im Vorher-Nachher-Vergleich.",
      "/assets/studio-wand.jpg", "/galerie", f'''<section class="page-hero">
   <div class="page-hero-inner wrap">
-    {crumbs("Galerie")}
     <h1>Den Unterschied sieht man erst im Vergleich.</h1>
     <p>Echte Aufnahmen aus unserer Halle. Links jeweils der Zustand bei der Annahme, rechts nach der Aufbereitung. Bild anklicken für die große Ansicht.</p>
   </div>
@@ -354,7 +348,8 @@ page("galerie", "Galerie – Vorher / Nachher | Glanzhof Fahrzeugaufbereitung",
       <h2>Fahrzeuge nach der Übergabe.</h2>
     </div>
     <div class="gallery">
-{chr(10).join(fig(s) for s in RESULTS)}
+{chr(10).join(fig(s) for s in RESULTS[:-1])}
+{fig(RESULTS[-1]).replace("<figure>", '<figure class="wide">')}
     </div>
   </div>
 </section>
@@ -367,7 +362,6 @@ page("ueber-uns", "Über uns | Glanzhof Fahrzeugaufbereitung",
   <div class="page-hero-inner wrap about">
     {shot("inhaber.jpg", "Christian Di Luca", "Inhaber von Glanzhof Fahrzeugaufbereitung.", "Christian Di Luca, Inhaber von Glanzhof Fahrzeugaufbereitung", 1086, 1448, "r-34", lazy=False)}
     <div>
-      {crumbs("Über uns")}
       <h1>Aufbereitung mit Anspruch</h1>
       <p>Glanzhof Fahrzeugaufbereitung wird von Christian Di Luca in Münchingen geführt. Jedes Fahrzeug wird persönlich angenommen, begutachtet und von Hand aufbereitet: von der Handwäsche über die Innenreinigung bis zur Hochglanzpolitur.</p>
       <p>Die Aufbereitung richtet sich nach dem Fahrzeug und seinem Zustand, ob Kleinwagen, Limousine, Coupé oder SUV.</p>
@@ -411,15 +405,14 @@ page("ueber-uns", "Über uns | Glanzhof Fahrzeugaufbereitung",
 # ---------- Kontakt ----------
 page("kontakt", "Kontakt & Terminanfrage | Glanzhof Fahrzeugaufbereitung",
      "Termin anfragen: Hintere Gasse 1, 70825 Münchingen. Rückmeldung innerhalb von 24 Stunden.",
-     "/assets/studio-wand.jpg", "/kontakt", f'''<section class="page-hero">
+     "/assets/studio-wand.jpg", "/kontakt", f'''<section class="page-hero page-hero--compact">
   <div class="page-hero-inner wrap">
-    {crumbs("Kontakt")}
     <h1>Termin anfragen, Fahrzeug beschreiben.</h1>
     <p>Paket wählen, Wunschtermin nennen und das Fahrzeug kurz beschreiben. Die Anfrage öffnet sich als fertige E-Mail an uns.</p>
   </div>
 </section>
 
-<section class="section">
+<section class="section section--close">
   <div class="wrap contact">
     <form class="form" data-anfrage action="mailto:info@glanzhof.de" method="post" enctype="text/plain">
       <div class="form-row">
@@ -474,9 +467,8 @@ MAILTO = '<a class="text-link" href="mailto:info@glanzhof.de">info@glanzhof.de</
 
 def legal(name, title, desc, h1, sections, note):
     body = "\n".join(f'      <section><h2>{h}</h2><p>{p}</p></section>' for h, p in sections)
-    page(name, title, desc, "/assets/studio-wand.jpg", "", f'''<section class="page-hero">
+    page(name, title, desc, "/assets/studio-wand.jpg", "", f'''<section class="page-hero page-hero--compact">
   <div class="page-hero-inner wrap">
-    {crumbs(h1)}
     <h1>{h1}</h1>
   </div>
 </section>

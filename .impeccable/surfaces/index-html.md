@@ -21,7 +21,7 @@ OWN-WORLD: Grund in tiefem Marineblau (#0a121c, Flächen #0f1a28 und #152334), T
 
 STORY: Der Besucher sieht das Ergebnis, versteht die drei Pakete mit Preis, glaubt den Vorher-Nachher-Bildern und fragt einen Termin an.
 
-FIRST VIEWPORT: Vollflächiges Hallenbild mit langsamem Zoom, unten links die Überschrift in bis zu 112 px, darunter zwei Buttons („Termin anfragen“ gefüllt, „Vorher / Nachher“ gerahmt), abgeschlossen von einer Haarlinie mit drei Fakten: Standort, Pakete ab 99 €, Rückmeldung in 24 Stunden. Navigation liegt über dem Bild.
+FIRST VIEWPORT: Vollflächiges Hallenbild mit langsamem Zoom, unten links die Überschrift in bis zu 96 px, darunter zwei Buttons („Termin anfragen“ gefüllt, „Vorher / Nachher“ gerahmt), abgeschlossen von einer Haarlinie mit drei Fakten: Standort, Pakete ab 99 €, Rückmeldung in 24 Stunden. Navigation liegt über dem Bild.
 
 FORM: Stil der vom Inhaber genannten Referenz, in Marineblau übersetzt. seed: none (pinned) — „mir gefällt der Stil von dieser Seite ‚http://www.mak-garten.de/index.html‘, mach das design so vom Stil her, und nur das Design, Bilder, preise, Daten usw... sollen bleiben“; Farbwelt per Rückfrage bestätigt: „Dunkles Marineblau“. Signature interaction: Füllung der Buttons steigt von unten auf; Motion grammar: gestaffelter Auftritt im Hero, Bilder öffnen sich beim Scrollen per Clip von unten.
 
