@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt & Terminanfrage | Glanzhof Fahrzeugaufbereitung</title>
+<meta name="description" content="Termin anfragen: Hintere Gasse 1, 70825 Münchingen. Rückmeldung innerhalb von 24 Stunden.">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Kontakt & Terminanfrage | Glanzhof Fahrzeugaufbereitung">
+<meta property="og:description" content="Termin anfragen: Hintere Gasse 1, 70825 Münchingen. Rückmeldung innerhalb von 24 Stunden.">
+<meta property="og:image" content="/assets/studio-wand.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta name="theme-color" content="#1b2c3e">
+
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/industry-9d7c2b75-7c9a-4902-b6bb-45d15ac6a966/styles.css">
+<script src="_ds/industry-9d7c2b75-7c9a-4902-b6bb-45d15ac6a966/_ds_bundle.js"></script>
+<link rel="stylesheet" href="mobile.css">
+<script src="nav-scroll.js"></script>
+<script src="mobile-nav.js" defer></script>
+<script src="interactions.js"></script>
+<style>
+body{margin:0;text-wrap:pretty}
+a{color:var(--color-accent-700)}
+a:hover{color:var(--color-accent-900)}
+.btn{border-radius:999px}
+.input{border-radius:12px}
+</style>
+</helmet>
+
+<nav data-nav="solid" style="position:sticky;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;gap:26px;flex-wrap:wrap;padding:14px clamp(20px,5vw,72px);background:#fff;border-bottom:1px solid var(--color-divider)">
+  <a href="/" style="margin-right:auto;display:flex;align-items:center;text-decoration:none">
+    <img src="assets/logo.png" alt="Glanzhof Fahrzeugaufbereitung" style="height:50px;display:block">
+  </a>
+  <button data-nav-toggle type="button" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div data-nav-menu>
+  <a data-nav-link="" href="/" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Start</a>
+  <a data-nav-link="" href="/leistungen" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Leistungen</a>
+  <a data-nav-link="" href="/galerie" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Galerie</a>
+  <a data-nav-link="" href="/ueber-uns" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Über uns</a>
+  <a data-nav-link="" data-nav-active="" href="/kontakt" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-accent-900)">Kontakt</a>
+  <a data-lift="" data-nav-cta="" href="/kontakt" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:#fff;background:var(--color-accent-900);border-radius:999px;padding:11px 20px">Termin anfragen →</a>
+  </div>
+</nav>
+
+<div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,72px)">
+
+  <section style="padding:clamp(40px,6vw,80px) 0 0">
+    <span style="display:block;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700);margin-bottom:20px">04 / Kontakt</span>
+    <h1 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(38px,5.5vw,76px);line-height:1.02;letter-spacing:0.005em;text-transform:uppercase;margin:0;max-width:24ch">Termin anfragen, Fahrzeug beschreiben.</h1>
+    <p style="font-size:17px;line-height:27px;max-width:58ch;margin:20px 0 0;color:var(--color-neutral-800)">Paket wählen, Wunschtermin nennen und das Fahrzeug kurz beschreiben. Die Anfrage öffnet sich als fertige E-Mail an uns.</p>
+  </section>
+
+  <section data-stack style="padding:clamp(36px,5vw,56px) 0 0;display:grid;grid-template-columns:minmax(0,7fr) minmax(260px,4fr);gap:clamp(28px,4vw,64px);align-items:start">
+
+    <form style="border:1px solid var(--color-divider);border-radius:24px;background:#fff;padding:clamp(24px,3vw,40px);display:grid;gap:20px" onSubmit="{{ senden }}">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px">
+        <label class="field" style="display:grid;gap:6px">
+          <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600">Name</span>
+          <input class="input" name="name" type="text" required="{{ true }}" placeholder="Ihr Name">
+        </label>
+        <label class="field" style="display:grid;gap:6px">
+          <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600">E-Mail oder Telefon</span>
+          <input class="input" name="kontakt" type="text" required="{{ true }}" placeholder="Für die Rückmeldung">
+        </label>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px">
+        <label class="field" style="display:grid;gap:6px">
+          <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600">Paket</span>
+          <select class="input" name="paket" value="{{ paketVorwahl }}" onChange="{{ paketWahl }}">
+            <option value="Glanz Basic">Glanz Basic (ab 99 €)</option>
+            <option value="Glanz Boost">Glanz Boost (ab 149 €)</option>
+            <option value="Glanz Premium">Glanz Premium (ab 299 €)</option>
+            <option value="Noch unentschieden">Noch unentschieden, bitte beraten</option>
+            <option value="Individuelle Anfrage">Individuelle Anfrage (Motorrad, Sonderwunsch)</option>
+          </select>
+        </label>
+        <label class="field" style="display:grid;gap:6px">
+          <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600">Fahrzeugkategorie</span>
+          <select class="input" name="klasse">
+            <option value="Kleinwagen">Kleinwagen</option>
+            <option value="Mittelklasse / Kombi">Mittelklasse (Limousine, Coupé, Kombi)</option>
+            <option value="Oberklasse / SUV">Oberklasse / SUV</option>
+            <option value="Motorrad / Roller">Motorrad / Roller (auf Anfrage)</option>
+          </select>
+        </label>
+      </div>
+      <label class="field" style="display:grid;gap:6px">
+        <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600">Wunschtermin</span>
+        <input class="input" name="termin" type="date">
+      </label>
+      <label class="field" style="display:grid;gap:6px">
+        <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600">Ihr Fahrzeug &amp; Anmerkungen</span>
+        <textarea class="input" name="fahrzeug" rows="4" placeholder="z. B. BMW 3er Touring, Innenraum stark verschmutzt, Tierhaare. Bei Motorrädern oder Sonderwünschen bitte kurz beschreiben, was gemacht werden soll."></textarea>
+      </label>
+      <button class="btn btn-primary btn-block" type="submit">Anfrage per E-Mail senden</button>
+      <p style="font-size:13px;line-height:20px;color:var(--color-neutral-700);margin:0">Es öffnet sich Ihr E-Mail-Programm mit der fertigen Anfrage an info@glanzhof.de. Nichts wird automatisch versendet.</p>
+    </form>
+
+    <aside style="display:grid;gap:20px">
+      <div style="border:1px solid var(--color-divider);border-radius:24px;background:#fff;padding:clamp(22px,2.5vw,30px);display:grid;gap:18px;font-size:15px;line-height:24px">
+        <div style="display:grid;gap:2px"><span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-neutral-700)">Inhaber</span><span>Christian Di Luca</span></div>
+        <div style="display:grid;gap:2px"><span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-neutral-700)">Telefon</span><a href="tel:+4915906246105">+49 159 062 461 05</a></div>
+        <div style="display:grid;gap:2px"><span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-neutral-700)">Adresse</span><span>Hintere Gasse 1, 70825 Münchingen</span></div>
+        <div style="display:grid;gap:2px"><span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-neutral-700)">E-Mail</span><a href="mailto:info@glanzhof.de">info@glanzhof.de</a></div>
+      </div>
+      <div style="border-radius:24px;background:var(--color-accent-900);padding:clamp(22px,2.5vw,30px);color:#fff">
+        <span style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;font-weight:600;color:var(--color-accent-200)">Zertifiziert</span>
+        <p style="font-size:15px;line-height:24px;margin:8px 0 0;color:var(--color-accent-100)">Durch die SONAX Detailing Academy geschultes Fachwissen.</p>
+      </div>
+    </aside>
+
+  </section>
+
+</div>
+
+<footer style="background:#fff;border-top:1px solid var(--color-divider);margin-top:clamp(56px,7vw,96px)">
+  <div style="max-width:1240px;margin:0 auto;padding:32px clamp(20px,5vw,72px);display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:13px;line-height:22px;letter-spacing:0.02em;color:var(--color-neutral-700)">
+    <span>Glanzhof Fahrzeugaufbereitung · Christian Di Luca</span>
+    <span style="display:flex;gap:18px;flex-wrap:wrap"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></span>
+    <span>Hintere Gasse 1, 70825 Münchingen · <a href="tel:+4915906246105">+49 159 062 461 05</a> · <a href="mailto:info@glanzhof.de">info@glanzhof.de</a></span>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { paket: new URLSearchParams(location.search).get('paket') || 'Glanz Basic' };
+  renderVals() {
+    return {
+      paketVorwahl: this.state.paket,
+      paketWahl: (e) => this.setState({ paket: e.target.value }),
+      senden: (e) => {
+        e.preventDefault();
+        const f = new FormData(e.target);
+        const termin = f.get('termin')
+          ? new Date(f.get('termin') + 'T00:00:00').toLocaleDateString('de-DE', { weekday: 'long', day: '2-digit', month: '2-digit', year: 'numeric' })
+          : 'kein Wunschtermin angegeben';
+        const body = [
+          'Guten Tag,',
+          '',
+          'ich möchte einen Termin zur Fahrzeugaufbereitung anfragen.',
+          '',
+          'Name: ' + f.get('name'),
+          'Rückmeldung an: ' + f.get('kontakt'),
+          'Paket: ' + f.get('paket'),
+          'Fahrzeugkategorie: ' + f.get('klasse'),
+          'Wunschtermin: ' + termin,
+          '',
+          'Fahrzeug & Anmerkungen:',
+          f.get('fahrzeug') || 'keine Angabe',
+          '',
+          'Viele Grüße',
+          f.get('name'),
+        ].join('\n');
+        location.href = 'mailto:info@glanzhof.de?subject=' +
+          encodeURIComponent('Terminanfrage: ' + f.get('paket')) +
+          '&body=' + encodeURIComponent(body);
+      },
+    };
+  }
+}
+</script>
+</body>
+</html>
