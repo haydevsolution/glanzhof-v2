@@ -5,129 +5,132 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Galerie – Vorher / Nachher | Glanzhof Fahrzeugaufbereitung</title>
 <meta name="description" content="Ergebnisse aus der Halle in Münchingen: Lackpolitur, Innenreinigung und Felgenaufbereitung im Vorher-Nachher-Vergleich.">
-<link rel="icon" href="/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:title" content="Galerie – Vorher / Nachher | Glanzhof Fahrzeugaufbereitung">
 <meta property="og:description" content="Ergebnisse aus der Halle in Münchingen: Lackpolitur, Innenreinigung und Felgenaufbereitung im Vorher-Nachher-Vergleich.">
 <meta property="og:image" content="/assets/studio-wand.jpg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
-<meta name="theme-color" content="#1b2c3e">
-
-<script src="./support.js"></script>
+<meta name="theme-color" content="#0a121c">
+<link rel="preload" href="assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
 </head>
 <body>
-<x-dc>
-<helmet>
-<link rel="stylesheet" href="_ds/industry-9d7c2b75-7c9a-4902-b6bb-45d15ac6a966/styles.css">
-<script src="_ds/industry-9d7c2b75-7c9a-4902-b6bb-45d15ac6a966/_ds_bundle.js"></script>
-<link rel="stylesheet" href="mobile.css">
-<script src="nav-scroll.js"></script>
-<script src="mobile-nav.js" defer></script>
-<script src="interactions.js"></script>
-<style>
-body{margin:0;text-wrap:pretty;background:var(--color-bg)}
-a{color:var(--color-accent-700)}
-a:hover{color:var(--color-accent-900)}
-</style>
-</helmet>
-
-<nav data-nav="solid" style="position:sticky;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;gap:26px;flex-wrap:wrap;padding:14px clamp(20px,5vw,72px);background:#fff;border-bottom:1px solid var(--color-divider)">
-  <a href="/" style="margin-right:auto;display:flex;align-items:center;text-decoration:none">
-    <img src="assets/logo.png" alt="Glanzhof Fahrzeugaufbereitung" style="height:50px;display:block">
-  </a>
-  <button data-nav-toggle type="button" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
-  <div data-nav-menu>
-  <a data-nav-link="" href="/" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Start</a>
-  <a data-nav-link="" href="/leistungen" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Leistungen</a>
-  <a data-nav-link="" data-nav-active="" href="/galerie" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-accent-900)">Galerie</a>
-  <a data-nav-link="" href="/ueber-uns" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Über uns</a>
-  <a data-nav-link="" href="/kontakt" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Kontakt</a>
-  <a data-lift="" data-nav-cta="" href="/kontakt" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:#fff;background:var(--color-accent-900);border-radius:999px;padding:11px 20px">Termin anfragen →</a>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="nav" data-nav>
+  <a class="brand" href="./"><img src="assets/logo-weiss.png" alt="Glanzhof Fahrzeugaufbereitung, zur Startseite" width="1322" height="586"></a>
+  <nav class="nav-links" id="hauptmenue" aria-label="Hauptmenü">
+    <a class="nav-link" href="./">Start</a>
+    <a class="nav-link" href="leistungen">Leistungen</a>
+    <a class="nav-link active" href="galerie" aria-current="page">Galerie</a>
+    <a class="nav-link" href="ueber-uns">Über uns</a>
+    <a class="nav-link" href="kontakt">Kontakt</a>
+    <a class="btn btn--solid nav-cta-mobile" href="kontakt">Termin anfragen <span class="arrow" aria-hidden="true"></span></a>
+  </nav>
+  <div class="nav-right">
+    <a class="btn btn--small" href="kontakt">Termin anfragen <span class="arrow" aria-hidden="true"></span></a>
+    <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue"><span></span><span></span><span></span></button>
   </div>
-</nav>
+</header>
+<main id="inhalt">
+<section class="page-hero">
+  <div class="page-hero-inner wrap">
+    <ol class="breadcrumb" aria-label="Brotkrumen"><li><a href="./">Start</a></li><li aria-current="page">Galerie</li></ol>
+    <h1>Den Unterschied sieht man erst im Vergleich.</h1>
+    <p>Echte Aufnahmen aus unserer Halle. Links jeweils der Zustand bei der Annahme, rechts nach der Aufbereitung. Bild anklicken für die große Ansicht.</p>
+  </div>
+</section>
 
-<div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,72px)">
-
-  <section style="padding:clamp(40px,6vw,80px) 0 0">
-    <span style="display:block;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700);margin-bottom:20px">02 / Galerie</span>
-    <h1 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(38px,5.5vw,76px);line-height:1.02;letter-spacing:0.005em;text-transform:uppercase;margin:0;max-width:24ch">Den Unterschied sieht man erst im Vergleich.</h1>
-    <p style="font-size:17px;line-height:27px;max-width:56ch;margin:20px 0 0;color:var(--color-neutral-800)">Echte Aufnahmen aus unserer Halle. Links jeweils der Zustand bei der Annahme, rechts nach der Aufbereitung. Bild anklicken für die große Ansicht.</p>
-  </section>
-
-  <section style="padding:clamp(36px,5vw,56px) 0 0">
-    <div data-compare-grid data-zoom-group="" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:clamp(20px,2.4vw,32px)">
-
-      <figure style="margin:0;border:1px solid var(--color-divider);border-radius:22px;background:#fff;overflow:hidden;display:flex;flex-direction:column">
-        <div style="position:relative">
-          <img data-zoom="" data-title="Lackpolitur" data-caption="Waschkratzer und Hologramme entfernt, Lack versiegelt. Links der Zustand bei der Annahme, rechts nach der Politur." src="assets/ba-tuergriff.jpg" alt="Lack an der Fahrertür vor und nach der Politur" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
-          <span style="position:absolute;left:12px;top:12px;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#fff;background:rgba(10,14,18,.78);border-radius:999px;padding:5px 12px">Vorher</span>
-          <span style="position:absolute;right:12px;top:12px;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#fff;background:var(--color-accent);border-radius:999px;padding:5px 12px">Nachher</span>
-          <span style="position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:rgba(255,255,255,.85)"></span>
+<section class="section">
+  <div class="wrap">
+    <div class="compare-grid">
+      <figure>
+        <div class="compare">
+          <a class="shot rv r-11" href="assets/ba-tuergriff.jpg" data-zoom data-title="Lackpolitur" data-caption="Waschkratzer und Hologramme entfernt, Lack versiegelt. Links der Zustand bei der Annahme, rechts nach der Politur."><img src="assets/ba-tuergriff.jpg" alt="Lack an der Fahrertür vor und nach der Politur" width="2048" height="2048" decoding="async"></a>
+          <span class="tag tag--before">Vorher</span><span class="tag tag--after">Nachher</span>
         </div>
-        <figcaption style="padding:18px 22px 22px;display:flex;flex-direction:column;gap:4px;flex:1">
-          <h2 style="font-family:var(--font-heading);font-weight:600;font-size:22px;letter-spacing:0.02em;text-transform:uppercase;margin:0">Lackpolitur</h2>
-          <p style="font-size:14px;line-height:22px;color:var(--color-neutral-700);margin:4px 0 0">Waschkratzer und Hologramme entfernt, Lack versiegelt</p>
-        </figcaption>
+        <figcaption><h2>Lackpolitur</h2><p>Waschkratzer und Hologramme entfernt, Lack versiegelt</p></figcaption>
       </figure>
-
-      <figure style="margin:0;border:1px solid var(--color-divider);border-radius:22px;background:#fff;overflow:hidden;display:flex;flex-direction:column">
-        <div style="position:relative">
-          <img data-zoom="" data-title="Felgenreinigung" data-caption="Bremsstaub und Flugrost gelöst, Felgenrand aufpoliert." src="assets/ba-felge.jpg" alt="Mercedes Felge vor und nach der Reinigung" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
-          <span style="position:absolute;left:12px;top:12px;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#fff;background:rgba(10,14,18,.78);border-radius:999px;padding:5px 12px">Vorher</span>
-          <span style="position:absolute;right:12px;top:12px;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#fff;background:var(--color-accent);border-radius:999px;padding:5px 12px">Nachher</span>
-          <span style="position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:rgba(255,255,255,.85)"></span>
+      <figure>
+        <div class="compare">
+          <a class="shot rv r-11" href="assets/ba-felge.jpg" data-zoom data-title="Felgenreinigung" data-caption="Bremsstaub und Flugrost gelöst, Felgenrand aufpoliert."><img src="assets/ba-felge.jpg" alt="Mercedes Felge vor und nach der Reinigung" width="2048" height="2048" loading="lazy" decoding="async"></a>
+          <span class="tag tag--before">Vorher</span><span class="tag tag--after">Nachher</span>
         </div>
-        <figcaption style="padding:18px 22px 22px;display:flex;flex-direction:column;gap:4px;flex:1">
-          <h2 style="font-family:var(--font-heading);font-weight:600;font-size:22px;letter-spacing:0.02em;text-transform:uppercase;margin:0">Felgenreinigung</h2>
-          <p style="font-size:14px;line-height:22px;color:var(--color-neutral-700);margin:4px 0 0">Bremsstaub und Flugrost gelöst, Felgenrand aufpoliert</p>
-        </figcaption>
+        <figcaption><h2>Felgenreinigung</h2><p>Bremsstaub und Flugrost gelöst, Felgenrand aufpoliert</p></figcaption>
       </figure>
-
-      <figure style="margin:0;border:1px solid var(--color-divider);border-radius:22px;background:#fff;overflow:hidden;display:flex;flex-direction:column">
-        <div style="position:relative">
-          <img data-zoom="" data-title="Innenreinigung" data-caption="Sitze, Teppich und Einstiege gründlich gereinigt." src="assets/ba-innenraum.jpg" alt="Innenraum eines Kleinwagens vor und nach der Reinigung" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
-          <span style="position:absolute;left:12px;top:12px;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#fff;background:rgba(10,14,18,.78);border-radius:999px;padding:5px 12px">Vorher</span>
-          <span style="position:absolute;right:12px;top:12px;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:#fff;background:var(--color-accent);border-radius:999px;padding:5px 12px">Nachher</span>
-          <span style="position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:rgba(255,255,255,.85)"></span>
+      <figure>
+        <div class="compare">
+          <a class="shot rv r-11" href="assets/ba-innenraum.jpg" data-zoom data-title="Innenreinigung" data-caption="Sitze, Teppich und Einstiege gründlich gereinigt."><img src="assets/ba-innenraum.jpg" alt="Innenraum eines Kleinwagens vor und nach der Reinigung" width="2048" height="2048" loading="lazy" decoding="async"></a>
+          <span class="tag tag--before">Vorher</span><span class="tag tag--after">Nachher</span>
         </div>
-        <figcaption style="padding:18px 22px 22px;display:flex;flex-direction:column;gap:4px;flex:1">
-          <h2 style="font-family:var(--font-heading);font-weight:600;font-size:22px;letter-spacing:0.02em;text-transform:uppercase;margin:0">Innenreinigung</h2>
-          <p style="font-size:14px;line-height:22px;color:var(--color-neutral-700);margin:4px 0 0">Sitze, Teppich und Einstiege gründlich gereinigt</p>
-        </figcaption>
+        <figcaption><h2>Innenreinigung</h2><p>Sitze, Teppich und Einstiege gründlich gereinigt</p></figcaption>
       </figure>
-
-
     </div>
-  </section>
+  </div>
+</section>
 
-  <section style="padding:clamp(48px,6vw,80px) 0 0">
-    <span style="display:block;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">Ergebnisse</span>
-    <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(26px,3.4vw,42px);line-height:1.08;letter-spacing:0.01em;text-transform:uppercase;margin:18px 0 0">Fahrzeuge nach der Übergabe.</h2>
-    <div data-gallery-grid data-zoom-group="" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:clamp(14px,1.6vw,22px);margin-top:32px">
-      <img data-zoom="" data-title="Porsche 911 GT3" data-caption="Nach der kompletten Aufbereitung unter der Hexagon-Beleuchtung." src="assets/gt3.jpg" alt="Porsche 911 GT3" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block">
-      <img data-zoom="" data-title="Mercedes G-Klasse" data-caption="Handwäsche, Lackpflege und Innenreinigung." src="assets/g-klasse.jpg" alt="Mercedes G-Klasse" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block">
-      <img data-zoom="" data-title="Porsche 911 Cabrio" data-caption="Lack poliert und versiegelt, Verdeck gepflegt." src="assets/911-cabrio.jpg" alt="Porsche 911 Cabrio" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block">
-      <img data-zoom="" data-title="Hochglanzpolitur" data-caption="Motorhaube nach der Politur, klare Spiegelung im Lack." src="assets/mercedes-haube.jpg" alt="Polierte Motorhaube mit klarer Spiegelung" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block">
-      <img data-zoom="" data-title="Porsche Panamera" data-caption="Außenaufbereitung mit Hochglanzpolitur." src="assets/panamera.jpg" alt="Porsche Panamera" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block">
-      <img data-zoom="" data-title="Porsche Macan" data-caption="Aufbereitung innen und außen." src="assets/macan.jpg" alt="Porsche Macan" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block">
-      <img data-zoom="" data-title="Vespa 50" data-caption="Zweiräder bereiten wir auf Anfrage auf." src="assets/vespa.jpg" alt="Vespa 50 nach der Aufbereitung" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block">
-      <img data-zoom="" data-title="Audi Cockpit" data-caption="Armaturen, Displays und Mittelkonsole gereinigt und gepflegt." src="assets/audi-cockpit.jpg" alt="Audi Cockpit nach der Innenreinigung" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block">
-      <img data-zoom="" data-title="Audi Einstieg" data-caption="Türverkleidung, Einstiege und Rücksitze gereinigt." src="assets/audi-tuer.jpg" alt="Audi Einstieg und Rücksitze" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block">
-      <img data-zoom="" data-title="Audi Felge" data-caption="Felge tiefengereinigt und versiegelt." src="assets/audi-felge.jpg" alt="Audi Felge nach der Reinigung" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block">
-      <img data-zoom="" data-title="Alcantara Rücksitzbank" data-caption="Nassreinigung der Polster, Fasern wieder aufgerichtet." src="assets/alcantara.jpg" alt="Alcantara Rücksitzbank nach der Nassreinigung" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block">
+<section class="section section--alt">
+  <div class="wrap">
+    <div class="head">
+      <h2>Fahrzeuge nach der Übergabe.</h2>
     </div>
-  </section>
-
-</div>
-
-<footer style="background:#fff;border-top:1px solid var(--color-divider);margin-top:clamp(56px,7vw,96px)">
-  <div style="max-width:1240px;margin:0 auto;padding:32px clamp(20px,5vw,72px);display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:13px;line-height:22px;letter-spacing:0.02em;color:var(--color-neutral-700)">
-    <span>Glanzhof Fahrzeugaufbereitung · Christian Di Luca</span>
-    <span style="display:flex;gap:18px;flex-wrap:wrap"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></span>
-    <span>Hintere Gasse 1, 70825 Münchingen · <a href="tel:+4915906246105">+49 159 062 461 05</a> · <a href="mailto:info@glanzhof.de">info@glanzhof.de</a></span>
+    <div class="gallery">
+      <figure><a class="shot rv r-34" href="assets/gt3.jpg" data-zoom data-title="Porsche 911 GT3" data-caption="Nach der kompletten Aufbereitung unter der Hexagon-Beleuchtung."><img src="assets/gt3.jpg" alt="Porsche 911 GT3" width="1152" height="2048" loading="lazy" decoding="async"></a><figcaption><p class="cap-title">Porsche 911 GT3</p></figcaption></figure>
+      <figure><a class="shot rv r-34" href="assets/g-klasse.jpg" data-zoom data-title="Mercedes G-Klasse" data-caption="Handwäsche, Lackpflege und Innenreinigung."><img src="assets/g-klasse.jpg" alt="Mercedes G-Klasse" width="1536" height="2048" loading="lazy" decoding="async"></a><figcaption><p class="cap-title">Mercedes G-Klasse</p></figcaption></figure>
+      <figure><a class="shot rv r-34" href="assets/911-cabrio.jpg" data-zoom data-title="Porsche 911 Cabrio" data-caption="Lack poliert und versiegelt, Verdeck gepflegt."><img src="assets/911-cabrio.jpg" alt="Porsche 911 Cabrio" width="1536" height="2048" loading="lazy" decoding="async"></a><figcaption><p class="cap-title">Porsche 911 Cabrio</p></figcaption></figure>
+      <figure><a class="shot rv r-34" href="assets/mercedes-haube.jpg" data-zoom data-title="Hochglanzpolitur" data-caption="Motorhaube nach der Politur, klare Spiegelung im Lack."><img src="assets/mercedes-haube.jpg" alt="Polierte Motorhaube mit klarer Spiegelung" width="1152" height="2048" loading="lazy" decoding="async"></a><figcaption><p class="cap-title">Hochglanzpolitur</p></figcaption></figure>
+      <figure><a class="shot rv r-34" href="assets/panamera.jpg" data-zoom data-title="Porsche Panamera" data-caption="Außenaufbereitung mit Hochglanzpolitur."><img src="assets/panamera.jpg" alt="Porsche Panamera" width="1536" height="2048" loading="lazy" decoding="async"></a><figcaption><p class="cap-title">Porsche Panamera</p></figcaption></figure>
+      <figure><a class="shot rv r-34" href="assets/macan.jpg" data-zoom data-title="Porsche Macan" data-caption="Aufbereitung innen und außen."><img src="assets/macan.jpg" alt="Porsche Macan" width="1152" height="2048" loading="lazy" decoding="async"></a><figcaption><p class="cap-title">Porsche Macan</p></figcaption></figure>
+      <figure><a class="shot rv r-34" href="assets/vespa.jpg" data-zoom data-title="Vespa 50" data-caption="Zweiräder bereiten wir auf Anfrage auf."><img src="assets/vespa.jpg" alt="Vespa 50 nach der Aufbereitung" width="1536" height="2048" loading="lazy" decoding="async"></a><figcaption><p class="cap-title">Vespa 50</p></figcaption></figure>
+      <figure><a class="shot rv r-34" href="assets/audi-cockpit.jpg" data-zoom data-title="Audi Cockpit" data-caption="Armaturen, Displays und Mittelkonsole gereinigt und gepflegt."><img src="assets/audi-cockpit.jpg" alt="Audi Cockpit nach der Innenreinigung" width="1536" height="2048" loading="lazy" decoding="async"></a><figcaption><p class="cap-title">Audi Cockpit</p></figcaption></figure>
+      <figure><a class="shot rv r-34" href="assets/audi-tuer.jpg" data-zoom data-title="Audi Einstieg" data-caption="Türverkleidung, Einstiege und Rücksitze gereinigt."><img src="assets/audi-tuer.jpg" alt="Audi Einstieg und Rücksitze" width="1536" height="2048" loading="lazy" decoding="async"></a><figcaption><p class="cap-title">Audi Einstieg</p></figcaption></figure>
+      <figure><a class="shot rv r-34" href="assets/audi-felge.jpg" data-zoom data-title="Audi Felge" data-caption="Felge tiefengereinigt und versiegelt."><img src="assets/audi-felge.jpg" alt="Audi Felge nach der Reinigung" width="1536" height="2048" loading="lazy" decoding="async"></a><figcaption><p class="cap-title">Audi Felge</p></figcaption></figure>
+      <figure><a class="shot rv r-34" href="assets/alcantara.jpg" data-zoom data-title="Alcantara Rücksitzbank" data-caption="Nassreinigung der Polster, Fasern wieder aufgerichtet."><img src="assets/alcantara.jpg" alt="Alcantara Rücksitzbank nach der Nassreinigung" width="1152" height="2048" loading="lazy" decoding="async"></a><figcaption><p class="cap-title">Alcantara Rücksitzbank</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo" src="assets/logo-weiss.png" alt="Glanzhof Fahrzeugaufbereitung" width="1322" height="586" loading="lazy">
+        <p>Glanzhof Fahrzeugaufbereitung · Christian Di Luca</p>
+      </div>
+      <div>
+        <h2>Seiten</h2>
+        <ul>
+          <li><a href="./">Start</a></li>
+          <li><a href="leistungen">Leistungen</a></li>
+          <li><a href="galerie">Galerie</a></li>
+          <li><a href="ueber-uns">Über uns</a></li>
+          <li><a href="kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Kontakt</h2>
+        <ul>
+          <li>Hintere Gasse 1, 70825 Münchingen</li>
+          <li><a href="tel:+4915906246105">+49 159 062 461 05</a></li>
+          <li><a href="mailto:info@glanzhof.de">info@glanzhof.de</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Rechtliches</h2>
+        <ul>
+          <li><a href="impressum">Impressum</a></li>
+          <li><a href="datenschutz">Datenschutz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Glanzhof Fahrzeugaufbereitung</span>
+      <span>Hintere Gasse 1, 70825 Münchingen</span>
+    </div>
   </div>
 </footer>
-</x-dc>
 </body>
 </html>

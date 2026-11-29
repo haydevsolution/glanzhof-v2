@@ -5,103 +5,119 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Über uns | Glanzhof Fahrzeugaufbereitung</title>
 <meta name="description" content="Christian Di Luca, geschult durch die SONAX Detailing Academy. Jedes Fahrzeug wird von Hand aufbereitet.">
-<link rel="icon" href="/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:title" content="Über uns | Glanzhof Fahrzeugaufbereitung">
 <meta property="og:description" content="Christian Di Luca, geschult durch die SONAX Detailing Academy. Jedes Fahrzeug wird von Hand aufbereitet.">
 <meta property="og:image" content="/assets/studio-wand.jpg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
-<meta name="theme-color" content="#1b2c3e">
-
-<script src="./support.js"></script>
+<meta name="theme-color" content="#0a121c">
+<link rel="preload" href="assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
 </head>
 <body>
-<x-dc>
-<helmet>
-<link rel="stylesheet" href="_ds/industry-9d7c2b75-7c9a-4902-b6bb-45d15ac6a966/styles.css">
-<script src="_ds/industry-9d7c2b75-7c9a-4902-b6bb-45d15ac6a966/_ds_bundle.js"></script>
-<link rel="stylesheet" href="mobile.css">
-<script src="nav-scroll.js"></script>
-<script src="mobile-nav.js" defer></script>
-<script src="interactions.js"></script>
-<style>
-body{margin:0;text-wrap:pretty;background:var(--color-bg)}
-a{color:var(--color-accent-700)}
-a:hover{color:var(--color-accent-900)}
-</style>
-</helmet>
-
-<nav data-nav="solid" style="position:sticky;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;gap:26px;flex-wrap:wrap;padding:14px clamp(20px,5vw,72px);background:#fff;border-bottom:1px solid var(--color-divider)">
-  <a href="/" style="margin-right:auto;display:flex;align-items:center;text-decoration:none">
-    <img src="assets/logo.png" alt="Glanzhof Fahrzeugaufbereitung" style="height:50px;display:block">
-  </a>
-  <button data-nav-toggle type="button" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
-  <div data-nav-menu>
-  <a data-nav-link="" href="/" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Start</a>
-  <a data-nav-link="" href="/leistungen" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Leistungen</a>
-  <a data-nav-link="" href="/galerie" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Galerie</a>
-  <a data-nav-link="" data-nav-active="" href="/ueber-uns" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-accent-900)">Über uns</a>
-  <a data-nav-link="" href="/kontakt" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-neutral-700)">Kontakt</a>
-  <a data-lift="" data-nav-cta="" href="/kontakt" style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:#fff;background:var(--color-accent-900);border-radius:999px;padding:11px 20px">Termin anfragen →</a>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="nav" data-nav>
+  <a class="brand" href="./"><img src="assets/logo-weiss.png" alt="Glanzhof Fahrzeugaufbereitung, zur Startseite" width="1322" height="586"></a>
+  <nav class="nav-links" id="hauptmenue" aria-label="Hauptmenü">
+    <a class="nav-link" href="./">Start</a>
+    <a class="nav-link" href="leistungen">Leistungen</a>
+    <a class="nav-link" href="galerie">Galerie</a>
+    <a class="nav-link active" href="ueber-uns" aria-current="page">Über uns</a>
+    <a class="nav-link" href="kontakt">Kontakt</a>
+    <a class="btn btn--solid nav-cta-mobile" href="kontakt">Termin anfragen <span class="arrow" aria-hidden="true"></span></a>
+  </nav>
+  <div class="nav-right">
+    <a class="btn btn--small" href="kontakt">Termin anfragen <span class="arrow" aria-hidden="true"></span></a>
+    <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue"><span></span><span></span><span></span></button>
   </div>
-</nav>
-
-<div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,72px)">
-
-  <section data-stack style="padding:clamp(40px,6vw,80px) 0 0;display:grid;grid-template-columns:minmax(220px,340px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center">
-    <div style="border-radius:24px;overflow:hidden;border:1px solid var(--color-divider);background:#fff">
-      <img data-zoom="" data-title="Christian Di Luca" data-caption="Inhaber von Glanzhof Fahrzeugaufbereitung." src="assets/inhaber.jpg" alt="Christian Di Luca, Inhaber von Glanzhof Fahrzeugaufbereitung" style="width:100%;aspect-ratio:3/4;object-fit:cover;display:block" />
-    </div>
+</header>
+<main id="inhalt">
+<section class="page-hero">
+  <div class="page-hero-inner wrap about">
+    <a class="shot rv r-34" href="assets/inhaber.jpg" data-zoom data-title="Christian Di Luca" data-caption="Inhaber von Glanzhof Fahrzeugaufbereitung."><img src="assets/inhaber.jpg" alt="Christian Di Luca, Inhaber von Glanzhof Fahrzeugaufbereitung" width="1086" height="1448" decoding="async"></a>
     <div>
-      <span style="display:block;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">03 / Über uns</span>
-      <h1 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(34px,4.6vw,64px);line-height:1.04;letter-spacing:0.005em;text-transform:uppercase;margin:20px 0 0">Aufbereitung mit Anspruch</h1>
-      <p style="font-size:17px;line-height:28px;max-width:58ch;margin:20px 0 0;color:var(--color-neutral-800)">Glanzhof Fahrzeugaufbereitung wird von Christian Di Luca in Münchingen geführt. Jedes Fahrzeug wird persönlich angenommen, begutachtet und von Hand aufbereitet: von der Handwäsche über die Innenreinigung bis zur Hochglanzpolitur.</p>
-      <p style="font-size:17px;line-height:28px;max-width:58ch;margin:16px 0 0;color:var(--color-neutral-800)">Die Aufbereitung richtet sich nach dem Fahrzeug und seinem Zustand, ob Kleinwagen, Limousine, Coupé oder SUV.</p>
-      <p style="font-size:15px;line-height:24px;margin:20px 0 0;color:var(--color-neutral-700)">Christian Di Luca · Inhaber</p>
+      <ol class="breadcrumb" aria-label="Brotkrumen"><li><a href="./">Start</a></li><li aria-current="page">Über uns</li></ol>
+      <h1>Aufbereitung mit Anspruch</h1>
+      <p>Glanzhof Fahrzeugaufbereitung wird von Christian Di Luca in Münchingen geführt. Jedes Fahrzeug wird persönlich angenommen, begutachtet und von Hand aufbereitet: von der Handwäsche über die Innenreinigung bis zur Hochglanzpolitur.</p>
+      <p>Die Aufbereitung richtet sich nach dem Fahrzeug und seinem Zustand, ob Kleinwagen, Limousine, Coupé oder SUV.</p>
+      <p class="signature">Christian Di Luca · Inhaber</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section style="padding:clamp(48px,6vw,80px) 0 0">
-    <span style="display:block;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">Die Halle</span>
-    <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(26px,3.4vw,42px);line-height:1.08;letter-spacing:0.01em;text-transform:uppercase;margin:18px 0 0;max-width:24ch">Eigene Halle, volles Licht.</h2>
-    <p style="font-size:16px;line-height:27px;margin:16px 0 0;color:var(--color-neutral-800);max-width:56ch">Unter der Hexagon-Beleuchtung wird jeder Kratzer sichtbar. Genau dafür ist sie da: was man nicht sieht, kann man nicht korrigieren.</p>
-    <div data-zoom-group="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(14px,1.8vw,24px);margin-top:32px">
-      <img data-zoom="" data-title="Arbeitsbereich" data-caption="Pflegemittel, Maschinen und Werkzeug an der Wand." src="assets/studio-wand.jpg" alt="Arbeitsbereich mit Pflegemitteln und Werkzeug" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;display:block">
+<section class="section">
+  <div class="wrap">
+    <div class="head">
+      <h2>Eigene Halle, volles Licht.</h2>
+      <p>Unter der Hexagon-Beleuchtung wird jeder Kratzer sichtbar. Genau dafür ist sie da: was man nicht sieht, kann man nicht korrigieren.</p>
     </div>
-  </section>
+    <a class="shot rv r-wide" href="assets/studio-wand.jpg" data-zoom data-title="Arbeitsbereich" data-caption="Pflegemittel, Maschinen und Werkzeug an der Wand."><img src="assets/studio-wand.jpg" alt="Arbeitsbereich mit Pflegemitteln und Werkzeug" width="3024" height="4032" loading="lazy" decoding="async"></a>
+  </div>
+</section>
 
-  <section style="padding:clamp(48px,6vw,80px) 0 0">
-    <div data-stack style="border-radius:24px;border:1px solid var(--color-divider);background:#fff;padding:clamp(26px,3.5vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,400px);gap:clamp(26px,4vw,56px);align-items:center">
+<section class="section section--alt">
+  <div class="wrap split">
+    <div>
+      <h2>SONAX Detailing Academy</h2>
+      <p>Unser Fachwissen ist durch die SONAX Detailing Academy geschult und zertifiziert, von der richtigen Waschtechnik bis zur professionellen Lackpolitur.</p>
+      <p class="note">SONAX Basic Seminar, abgeschlossen am 05.02.2025.</p>
+    </div>
+    <a class="shot cert rv" href="assets/zertifikat-sonax.jpg" data-zoom data-title="SONAX Basic Zertifikat" data-caption="SONAX Basic Seminar, abgeschlossen am 05.02.2025."><img src="assets/zertifikat-sonax.jpg" alt="SONAX Basic Zertifikat für Christian Di Luca" width="1098" height="1433" loading="lazy" decoding="async"></a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap band">
+    <div>
+      <h2>Überzeugen Sie sich selbst</h2>
+      <p>Fragen Sie einen Termin an. Wir melden uns kurzfristig mit einer Bestätigung.</p>
+    </div>
+    <a class="btn btn--solid" href="kontakt">Termin anfragen <span class="arrow" aria-hidden="true"></span></a>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
       <div>
-        <span style="display:block;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700);margin-bottom:12px">Zertifiziert</span>
-        <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(26px,3vw,38px);line-height:1.12;letter-spacing:0.02em;text-transform:uppercase;margin:0">SONAX Detailing Academy</h2>
-        <p style="font-size:16px;line-height:26px;max-width:56ch;margin:16px 0 0;color:var(--color-neutral-800)">Unser Fachwissen ist durch die SONAX Detailing Academy geschult und zertifiziert, von der richtigen Waschtechnik bis zur professionellen Lackpolitur.</p>
-        <p style="font-size:15px;line-height:24px;margin:14px 0 0;color:var(--color-neutral-700)">SONAX Basic Seminar, abgeschlossen am 05.02.2025.</p>
+        <img class="footer-logo" src="assets/logo-weiss.png" alt="Glanzhof Fahrzeugaufbereitung" width="1322" height="586" loading="lazy">
+        <p>Glanzhof Fahrzeugaufbereitung · Christian Di Luca</p>
       </div>
-      <img data-zoom="" data-title="SONAX Basic Zertifikat" data-caption="SONAX Basic Seminar, abgeschlossen am 05.02.2025." src="assets/zertifikat-sonax.jpg" alt="SONAX Basic Zertifikat für Christian Di Luca" style="width:100%;border:1px solid var(--color-divider);border-radius:18px;display:block" />
-    </div>
-  </section>
-
-  <section style="padding:clamp(48px,6vw,80px) 0 0">
-    <div style="border-radius:24px;background:var(--color-accent-900);padding:clamp(28px,3.5vw,48px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
       <div>
-        <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(22px,2.6vw,30px);letter-spacing:0.02em;text-transform:uppercase;margin:0;color:#fff">Überzeugen Sie sich selbst</h2>
-        <p style="font-size:16px;line-height:25px;margin:10px 0 0;max-width:50ch;color:var(--color-accent-100)">Fragen Sie einen Termin an. Wir melden uns kurzfristig mit einer Bestätigung.</p>
+        <h2>Seiten</h2>
+        <ul>
+          <li><a href="./">Start</a></li>
+          <li><a href="leistungen">Leistungen</a></li>
+          <li><a href="galerie">Galerie</a></li>
+          <li><a href="ueber-uns">Über uns</a></li>
+          <li><a href="kontakt">Kontakt</a></li>
+        </ul>
       </div>
-      <a data-lift="" href="/kontakt" style="font-size:13px;letter-spacing:0.12em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--color-accent-900);background:#fff;border-radius:999px;padding:14px 24px">Termin anfragen →</a>
+      <div>
+        <h2>Kontakt</h2>
+        <ul>
+          <li>Hintere Gasse 1, 70825 Münchingen</li>
+          <li><a href="tel:+4915906246105">+49 159 062 461 05</a></li>
+          <li><a href="mailto:info@glanzhof.de">info@glanzhof.de</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Rechtliches</h2>
+        <ul>
+          <li><a href="impressum">Impressum</a></li>
+          <li><a href="datenschutz">Datenschutz</a></li>
+        </ul>
+      </div>
     </div>
-  </section>
-
-</div>
-
-<footer style="background:#fff;border-top:1px solid var(--color-divider);margin-top:clamp(56px,7vw,96px)">
-  <div style="max-width:1240px;margin:0 auto;padding:32px clamp(20px,5vw,72px);display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:13px;line-height:22px;letter-spacing:0.02em;color:var(--color-neutral-700)">
-    <span>Glanzhof Fahrzeugaufbereitung · Christian Di Luca</span>
-    <span style="display:flex;gap:18px;flex-wrap:wrap"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></span>
-    <span>Hintere Gasse 1, 70825 Münchingen · <a href="tel:+4915906246105">+49 159 062 461 05</a> · <a href="mailto:info@glanzhof.de">info@glanzhof.de</a></span>
+    <div class="footer-bottom">
+      <span>Glanzhof Fahrzeugaufbereitung</span>
+      <span>Hintere Gasse 1, 70825 Münchingen</span>
+    </div>
   </div>
 </footer>
-</x-dc>
 </body>
 </html>
